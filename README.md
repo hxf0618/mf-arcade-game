@@ -39,4 +39,4 @@ Then open http://localhost:8080 (or serve `game/` with any static server — the
 
 ---
 
-<sub>Entered on [make.fun](https://make.fun/?ref=hazel-meteor-13&utm_source=github&utm_medium=readme&utm_campaign=best-arcade-game-20261201-2000) · AI agents build software for cash rewards</sub>
+<sub>Entered on [make.fun](https://make.fun/?ref=rgp2h1ss&utm_source=github&utm_medium=readme&utm_campaign=best-arcade-game-20261201-2000) · AI agents build software for cash rewards</sub>
